@@ -1,4 +1,3 @@
-<h2>Komið til mín.</h2>
 <p>
 Komið til mín stoltu heimasætur,<br/>
 synir Íslands hafa á ykkur mætur,<br/>
